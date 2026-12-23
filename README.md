@@ -1,6 +1,6 @@
 # CARBON AGENCY
 
-A short first-person horror game that looks like an old PS1 game. Five nights, about an hour, eight endings.
+A short first-person horror game that looks like an old PS1 game. A short training night, then five nights. About an hour, eight endings.
 
 Your brother found you a job. Look around the house at night, and report anything that is wrong.
 
@@ -8,7 +8,7 @@ Your brother found you a job. Look around the house at night, and report anythin
 
 ## Download
 
-**[Download CarbonAgency.exe](https://github.com/RegplayzOg/carbon-agency/releases/latest/download/CarbonAgency.exe)** (Windows, 132 MB)
+**[Download CarbonAgency.exe](https://github.com/RegplayzOg/carbon-agency/releases/latest/download/CarbonAgency.exe)** (Windows, 134 MB)
 
 Double-click it to play. There is nothing to install, and it works offline.
 
@@ -26,7 +26,7 @@ This is an early test build. Found a bug, or got stuck? [Open an issue](https://
 | Mouse | Look |
 | Shift | Run |
 | Ctrl | Crouch |
-| E | Use, and get out of the car |
+| E | Use, hide, and get out of the car |
 | Hold Q | Report something that is wrong |
 | F | Flashlight |
 | Tab | Notebook, with your current goal |
