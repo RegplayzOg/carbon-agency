@@ -27,9 +27,11 @@ Some of those were rendered with earshot (github.com/Leonxlnx/earshot). Its code
 
 VOICES
 
-Made on a computer. No real person's voice was recorded.
+Made on a computer. Nobody recorded lines for this game.
+Sam's voice is modelled on speaker p311 of the CSTR VCTK Corpus by Junichi Yamagishi, Christophe Veaux and Kirsten MacDonald, University of Edinburgh, CC BY 4.0 licence. Changed: slowed down, then used to make new lines. The speaker did not say these lines and has no part in this game.
+https://creativecommons.org/licenses/by/4.0/
 Chatterbox and Chatterbox Turbo by Resemble AI, MIT licence. The audio carries Resemble AI's inaudible Perth watermark.
-Reference voices made with Kokoro-82M by hexgrad, Apache 2.0 licence.
+The other reference voices were made with Kokoro-82M by hexgrad, Apache 2.0 licence.
 
 FONTS
 

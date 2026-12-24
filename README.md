@@ -4,11 +4,13 @@ A short first-person horror game that looks like an old PS1 game. A short traini
 
 Your brother found you a job. Look around the house at night, and report anything that is wrong.
 
+There is also a second, shorter story: **Play as Dan**. It gives away the first one, so play that one first.
+
 ![Driving at night](screenshot.png)
 
 ## Download
 
-**[Download CarbonAgency.exe](https://github.com/RegplayzOg/carbon-agency/releases/latest/download/CarbonAgency.exe)** (Windows, 136 MB)
+**[Download CarbonAgency.exe](https://github.com/RegplayzOg/carbon-agency/releases/latest/download/CarbonAgency.exe)** (Windows, 139 MB)
 
 Double-click it to play. There is nothing to install, and it works offline.
 
@@ -38,6 +40,6 @@ Keys can be changed in Settings. For less flicker, turn on Steady lights under P
 
 ## Credits
 
-Made with Godot and Blender. The voices are computer-generated. Full credits and licences are in [CREDITS.txt](CREDITS.txt).
+Made with Godot and Blender. The voices are computer-generated. Sam's voice is modelled on speaker p311 of the CSTR VCTK Corpus (University of Edinburgh, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), slowed down. Full credits and licences are in [CREDITS.txt](CREDITS.txt).
 
 Free to play, share the link and stream. All rights reserved.
